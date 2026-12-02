@@ -1,5 +1,5 @@
 import java.util.List;
-
+import java.util.*;
 /**
  * The DuplicateRemover class provides a method to remove duplicate words
  * from an array of strings and return a sorted list of unique words.
